@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>js is running</h1> 
+   <script>
+    let animal = {
+    name: "Dog",
+    breed: "golden retriver"
+    };
+
+    let car = {
+    brand: "Honda",
+    model: "City"
+    };
+
+    console.log(animal, car);
+
+    let text = "hello";
+    let reverse = text.split("").reverse().join("");
+    console.log(reverse);
+
+    let nums = [4, 9, 1, 7, 3];
+    console.log( Math.max(...nums),"Highest");
+    console.log( Math.min(...nums),"Lowest");
+
+    let a = [5, 2, 9, 1];
+    a.sort((x, y) => x - y);
+    console.log(a);
+
+    let arr2 = [10, 20, 30, 40, 50];
+    console.log(arr2.splice(0, 3));
+
+    let arr3 = [1, 2, 3, 4, 5];
+    arr3.splice(3, 1, 99, 100); // remove index 3 add 2 elements
+    console.log(arr3);
+
+
+   </script>
+</body>
+</html>
